@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 39 | 5 | 0 | 1 | 46 |
-| last60d | 2026-10-10 | 2 | 95 | 14 | 5 | 7 | 99 |
-| 90d | 2026-09-10 | 3 | 127 | 20 | 12 | 17 | 130 |
-| last180d | 2026-06-12 | 4 | 212 | 27 | 45 | 27 | 277 |
-| 360d | 2025-12-14 | 6 | 502 | 27 | 120 | 67 | 595 |
-| last720d | 2024-12-19 | 13 | 1020 | 29 | 305 | 120 | 1119 |
+| 30d | 2026-11-10 | 0 | 39 | 4 | 0 | 0 | 46 |
+| last60d | 2026-10-11 | 2 | 92 | 14 | 4 | 7 | 99 |
+| 90d | 2026-09-11 | 3 | 124 | 20 | 10 | 17 | 130 |
+| last180d | 2026-06-13 | 4 | 212 | 27 | 45 | 27 | 277 |
+| 360d | 2025-12-15 | 6 | 501 | 27 | 117 | 64 | 595 |
+| last720d | 2024-12-20 | 13 | 1019 | 29 | 305 | 120 | 1117 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:11:53Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:40:18Z._
