@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,290 · **Forks**: 1,348 · **Open issues**: 1,386 · **Contributors**: 333
+- **Stars**: 11,292 · **Forks**: 1,348 · **Open issues**: 1,387 · **Contributors**: 333
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 2490 · **Open PRs**: 29 · **Closed issues**: 1208 · **Open issues**: 178 · **Commits**: 3330
+- **Releases**: 29 · **Merged PRs**: 2490 · **Open PRs**: 29 · **Closed issues**: 1208 · **Open issues**: 179 · **Commits**: 3330
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 39 | 4 | 0 | 0 | 46 |
-| last60d | 2026-10-11 | 2 | 92 | 14 | 4 | 7 | 99 |
-| 90d | 2026-09-11 | 3 | 124 | 20 | 10 | 17 | 130 |
-| last180d | 2026-06-13 | 4 | 212 | 27 | 45 | 27 | 277 |
-| 360d | 2025-12-15 | 6 | 501 | 27 | 117 | 64 | 595 |
-| last720d | 2024-12-20 | 13 | 1019 | 29 | 305 | 120 | 1117 |
+| 30d | 2026-11-11 | 0 | 37 | 4 | 0 | 1 | 46 |
+| last60d | 2026-10-12 | 2 | 90 | 14 | 4 | 8 | 99 |
+| 90d | 2026-09-12 | 3 | 121 | 20 | 9 | 18 | 130 |
+| last180d | 2026-06-14 | 4 | 210 | 27 | 45 | 28 | 277 |
+| 360d | 2025-12-16 | 6 | 501 | 27 | 116 | 65 | 595 |
+| last720d | 2024-12-21 | 13 | 1017 | 29 | 305 | 121 | 1117 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:40:18Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:59:41Z._
