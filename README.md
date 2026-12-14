@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2026.10.28` (2026-10-28)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 11,293 · **Forks**: 1,348 · **Open issues**: 1,388 · **Contributors**: 333
+- **Stars**: 11,295 · **Forks**: 1,348 · **Open issues**: 1,388 · **Contributors**: 335
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 2490 · **Open PRs**: 33 · **Closed issues**: 1208 · **Open issues**: 180 · **Commits**: 3330
+- **Releases**: 29 · **Merged PRs**: 2492 · **Open PRs**: 33 · **Closed issues**: 1208 · **Open issues**: 180 · **Commits**: 3332
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 36 | 8 | 0 | 2 | 35 |
-| last60d | 2026-10-14 | 2 | 88 | 18 | 4 | 8 | 73 |
-| 90d | 2026-09-14 | 3 | 118 | 24 | 9 | 16 | 119 |
-| last180d | 2026-06-16 | 4 | 208 | 31 | 45 | 29 | 269 |
-| 360d | 2025-12-18 | 6 | 497 | 31 | 116 | 64 | 582 |
-| last720d | 2024-12-23 | 13 | 1014 | 33 | 304 | 121 | 1112 |
+| 30d | 2026-11-14 | 0 | 37 | 9 | 0 | 2 | 37 |
+| last60d | 2026-10-15 | 2 | 88 | 18 | 4 | 8 | 75 |
+| 90d | 2026-09-15 | 3 | 119 | 23 | 9 | 16 | 121 |
+| last180d | 2026-06-17 | 4 | 210 | 31 | 45 | 29 | 271 |
+| 360d | 2025-12-19 | 6 | 499 | 31 | 116 | 64 | 584 |
+| last720d | 2024-12-24 | 13 | 1016 | 33 | 304 | 121 | 1114 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:27:14Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:59:36Z._
