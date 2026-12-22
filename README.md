@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,310 · **Forks**: 1,357 · **Open issues**: 1,392 · **Contributors**: 336
+- **Stars**: 11,314 · **Forks**: 1,357 · **Open issues**: 1,392 · **Contributors**: 336
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 2505 · **Open PRs**: 27 · **Closed issues**: 1211 · **Open issues**: 181 · **Commits**: 3345
+- **Releases**: 29 · **Merged PRs**: 2505 · **Open PRs**: 25 · **Closed issues**: 1211 · **Open issues**: 181 · **Commits**: 3345
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 40 | 13 | 1 | 5 | 39 |
-| last60d | 2026-10-22 | 2 | 81 | 13 | 3 | 8 | 83 |
-| 90d | 2026-09-22 | 2 | 126 | 18 | 11 | 17 | 130 |
-| last180d | 2026-06-24 | 4 | 220 | 25 | 48 | 29 | 279 |
-| 360d | 2025-12-26 | 6 | 492 | 25 | 116 | 60 | 579 |
-| last720d | 2024-12-31 | 13 | 1027 | 27 | 300 | 122 | 1124 |
+| 30d | 2026-11-22 | 0 | 40 | 11 | 1 | 5 | 39 |
+| last60d | 2026-10-23 | 1 | 81 | 11 | 2 | 8 | 83 |
+| 90d | 2026-09-23 | 2 | 126 | 16 | 11 | 17 | 130 |
+| last180d | 2026-06-25 | 4 | 219 | 23 | 48 | 29 | 279 |
+| 360d | 2025-12-27 | 6 | 489 | 23 | 115 | 60 | 579 |
+| last720d | 2025-01-01 | 13 | 1027 | 25 | 300 | 122 | 1124 |
 
 ## Release assets
 
@@ -106,6 +106,15 @@ Lowest-scoring checks:
 | [pwndbg_2026.10.28_x86_64-portable.tar.xz](https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64-portable.tar.xz) | 105.8 MiB | `other` |
 | [pwndbg_2026.10.28_x86_64.apk](https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64.apk) | 177.0 MiB | `other` |
 
+## Distribution status
+
+Reported by **36** distros on [repology.org](https://repology.org/project/pwndbg). **2** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2026.10.28` | ⚠️ outdated |
+| Alpine edge | `2026.10.28` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pwndbg` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -115,4 +124,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:51Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:40:40Z._

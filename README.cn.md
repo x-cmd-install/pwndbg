@@ -48,22 +48,22 @@ x install pwndbg
 
 ## 流行度
 
-- **Star**: 11,310 · **Fork**: 1,357 · **开放 issue**: 1,392 · **贡献者**: 336
+- **Star**: 11,314 · **Fork**: 1,357 · **开放 issue**: 1,392 · **贡献者**: 336
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 2505 · **开放 PR**: 27 · **已关闭 issue**: 1211 · **开放 issue**: 181 · **提交数**: 3345
+- **发布数**: 29 · **已合并 PR**: 2505 · **开放 PR**: 25 · **已关闭 issue**: 1211 · **开放 issue**: 181 · **提交数**: 3345
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 40 | 13 | 1 | 5 | 39 |
-| last60d | 2026-10-22 | 2 | 81 | 13 | 3 | 8 | 83 |
-| 90d | 2026-09-22 | 2 | 126 | 18 | 11 | 17 | 130 |
-| last180d | 2026-06-24 | 4 | 220 | 25 | 48 | 29 | 279 |
-| 360d | 2025-12-26 | 6 | 492 | 25 | 116 | 60 | 579 |
-| last720d | 2024-12-31 | 13 | 1027 | 27 | 300 | 122 | 1124 |
+| 30d | 2026-11-22 | 0 | 40 | 11 | 1 | 5 | 39 |
+| last60d | 2026-10-23 | 1 | 81 | 11 | 2 | 8 | 83 |
+| 90d | 2026-09-23 | 2 | 126 | 16 | 11 | 17 | 130 |
+| last180d | 2026-06-25 | 4 | 219 | 23 | 48 | 29 | 279 |
+| 360d | 2025-12-27 | 6 | 489 | 23 | 115 | 60 | 579 |
+| last720d | 2025-01-01 | 13 | 1027 | 25 | 300 | 122 | 1124 |
 
 ## Release 资产
 
@@ -106,6 +106,15 @@ x install pwndbg
 | [pwndbg_2026.10.28_x86_64-portable.tar.xz](https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64-portable.tar.xz) | 105.8 MiB | `other` |
 | [pwndbg_2026.10.28_x86_64.apk](https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64.apk) | 177.0 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pwndbg) 上共有 **36** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2026.10.28` | ⚠️ outdated |
+| Alpine edge | `2026.10.28` | ⚠️ outdated |
+
 ## 改进这些数据
 
 pwndbg 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pwndbg` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -115,4 +124,4 @@ pwndbg 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:24:52Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:40:41Z._
