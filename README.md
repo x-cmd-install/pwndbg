@@ -14,13 +14,13 @@ x install pwndbg
 
 ## Code insight
 
-Total: **345,392** lines of code across **575** files in the top 5 languages.
+Total: **345,559** lines of code across **576** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 222,669 | 0 | 0 | 1 |
-| Python | 117,482 | 7,637 | 17,721 | 487 |
-| Sh | 1,679 | 148 | 327 | 27 |
+| Python | 117,624 | 7,695 | 17,746 | 488 |
+| Sh | 1,704 | 157 | 330 | 27 |
 | C | 1,250 | 175 | 341 | 53 |
 | Nix | 992 | 305 | 81 | 7 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2026.10.28` (2026-10-28)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 11,318 · **Forks**: 1,358 · **Open issues**: 1,393 · **Contributors**: 338
+- **Stars**: 11,320 · **Forks**: 1,358 · **Open issues**: 1,394 · **Contributors**: 338
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 2508 · **Open PRs**: 25 · **Closed issues**: 1212 · **Open issues**: 181 · **Commits**: 3348
+- **Releases**: 29 · **Merged PRs**: 2510 · **Open PRs**: 24 · **Closed issues**: 1212 · **Open issues**: 182 · **Commits**: 3350
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 43 | 11 | 2 | 5 | 42 |
-| last60d | 2026-10-24 | 1 | 83 | 11 | 3 | 8 | 86 |
-| 90d | 2026-09-24 | 2 | 129 | 16 | 12 | 17 | 133 |
-| last180d | 2026-06-26 | 4 | 220 | 23 | 49 | 29 | 282 |
-| 360d | 2025-12-28 | 6 | 492 | 23 | 116 | 60 | 582 |
-| last720d | 2025-01-02 | 13 | 1030 | 25 | 301 | 122 | 1126 |
+| 30d | 2026-11-24 | 0 | 45 | 10 | 2 | 6 | 44 |
+| last60d | 2026-10-25 | 1 | 83 | 10 | 3 | 9 | 88 |
+| 90d | 2026-09-25 | 2 | 130 | 15 | 12 | 18 | 135 |
+| last180d | 2026-06-27 | 4 | 222 | 22 | 49 | 30 | 284 |
+| 360d | 2025-12-29 | 6 | 492 | 22 | 115 | 60 | 584 |
+| last720d | 2025-01-03 | 13 | 1031 | 24 | 301 | 123 | 1128 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:52:44Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:58:03Z._
