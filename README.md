@@ -14,15 +14,15 @@ x install pwndbg
 
 ## Code insight
 
-Total: **345,771** lines of code across **577** files in the top 5 languages.
+Total: **345,801** lines of code across **577** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 222,669 | 0 | 0 | 1 |
-| Python | 117,628 | 7,693 | 17,746 | 488 |
-| Sh | 1,758 | 156 | 332 | 27 |
+| Python | 117,634 | 7,693 | 17,747 | 488 |
+| Sh | 1,756 | 156 | 331 | 27 |
 | C | 1,250 | 175 | 341 | 53 |
-| Nix | 1,145 | 359 | 82 | 8 |
+| Nix | 1,170 | 363 | 82 | 8 |
 
 ## OpenSSF Scorecard
 
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 2511 · **Open PRs**: 24 · **Closed issues**: 1212 · **Open issues**: 182 · **Commits**: 3351
+- **Releases**: 29 · **Merged PRs**: 2513 · **Open PRs**: 24 · **Closed issues**: 1212 · **Open issues**: 182 · **Commits**: 3353
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 43 | 10 | 2 | 6 | 45 |
-| last60d | 2026-10-26 | 1 | 83 | 10 | 3 | 8 | 89 |
-| 90d | 2026-09-26 | 2 | 131 | 15 | 12 | 18 | 136 |
-| last180d | 2026-06-28 | 4 | 221 | 22 | 49 | 30 | 285 |
-| 360d | 2025-12-30 | 6 | 489 | 22 | 112 | 60 | 585 |
-| last720d | 2025-01-04 | 13 | 1032 | 24 | 301 | 123 | 1129 |
+| 30d | 2026-11-26 | 0 | 43 | 10 | 2 | 6 | 47 |
+| last60d | 2026-10-27 | 1 | 85 | 10 | 3 | 8 | 91 |
+| 90d | 2026-09-27 | 2 | 132 | 15 | 12 | 18 | 138 |
+| last180d | 2026-06-29 | 4 | 222 | 22 | 49 | 30 | 287 |
+| 360d | 2025-12-31 | 6 | 490 | 22 | 112 | 59 | 587 |
+| last720d | 2025-01-05 | 13 | 1034 | 24 | 301 | 123 | 1131 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:51:26Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:48:01Z._
