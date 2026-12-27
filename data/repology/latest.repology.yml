@@ -24,6 +24,18 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
+- repo: vaur
+  srcname: pwndbg-git
+  binname: pwndbg-git
+  visiblename: pwndbg-git
+  version: 2026.02.18.r1.g5eb91f4
+  origversion: 2026.02.18.r1.g5eb91f4-1
+  status: rolling
+  summary: Makes debugging with GDB suck less
+  maintainers:
+    - anthraxx@aur
+  licenses:
+    - MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: pwndbg
@@ -471,3 +483,15 @@
     - MIT
   categories:
     - extra/development
+- repo: vaur
+  srcname: pwndbg-bin
+  binname: pwndbg-bin
+  visiblename: pwndbg-bin
+  version: 2026.10.28
+  origversion: 2026.10.28-1
+  status: outdated
+  summary: Exploit Development and Reverse Engineering with GDB Made Easy (isolated install)
+  maintainers:
+    - rocketdev@aur
+  licenses:
+    - MIT
