@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 159821744,
       "digest": "sha256:5331730dc8890dd79941be0871c10aa4fe24364c3b0b23cf4c5a7c73f57a8dbf",
-      "download_count": 75,
+      "download_count": 77,
       "created_at": "2026-10-28T20:21:09Z",
       "updated_at": "2026-10-28T20:21:13Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1-aarch64.pkg.tar.zst"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 246273507,
       "digest": "sha256:1adef72b1136e4d7b68af020700518b855eac76edcb6306574e8912d8de02340",
-      "download_count": 79,
+      "download_count": 80,
       "created_at": "2026-10-28T20:37:19Z",
       "updated_at": "2026-10-28T20:37:25Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1.x86_64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 234800902,
       "digest": "sha256:4ccde23d624f562465dc04e94266ee1959b4888dae0591427249919b8c053934",
-      "download_count": 601,
+      "download_count": 606,
       "created_at": "2026-10-28T20:34:23Z",
       "updated_at": "2026-10-28T20:34:30Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 143630916,
       "digest": "sha256:15d3e508470c6a8564da031502e24aac2a7df301ccb326b97bfe67d9cc344554",
-      "download_count": 87,
+      "download_count": 89,
       "created_at": "2026-10-28T20:55:10Z",
       "updated_at": "2026-10-28T20:55:23Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_macos_amd64-portable.tar.xz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 132389580,
       "digest": "sha256:9c540bffce655aee35977380f272c685bb4c029f62b8d259f958737b20aad91f",
-      "download_count": 545,
+      "download_count": 550,
       "created_at": "2026-10-28T20:36:06Z",
       "updated_at": "2026-10-28T20:36:11Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_macos_arm64-portable.tar.xz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 163805952,
       "digest": "sha256:924c49c12d8d07eaadebdf0c1a87b1c9fe317c5f284c3f5a7654aadd3649dc74",
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2026-10-28T20:46:54Z",
       "updated_at": "2026-10-28T20:46:58Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_powerpc64le-portable.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 166568408,
       "digest": "sha256:07975a19883c93ff76335628b85f63cdab57e68a5c5c15065f350cefb1c87868",
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2026-10-28T20:31:21Z",
       "updated_at": "2026-10-28T20:31:26Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_riscv64-portable.tar.xz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 149446252,
       "digest": "sha256:359dd4f2c2938a295e01b7e0a228644eecae2809bdff053ba48ec101942c4304",
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2026-10-28T20:42:36Z",
       "updated_at": "2026-10-28T20:42:41Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_s390x-portable.tar.xz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 156347340,
       "digest": "sha256:003c5b7ec6bbaa2f4efa05ee2f9cf8cb73c242dd6fcef320a42ccb197f2784bf",
-      "download_count": 71,
+      "download_count": 72,
       "created_at": "2026-10-28T20:41:24Z",
       "updated_at": "2026-10-28T20:41:30Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_32-portable.tar.xz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 147995840,
       "digest": "sha256:ff0db8710314992f03108fd8e6cf7b0d27db8ed9d8b29b2798a2b0da38973fe1",
-      "download_count": 696,
+      "download_count": 710,
       "created_at": "2026-10-28T20:28:55Z",
       "updated_at": "2026-10-28T20:29:01Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_64-portable.tar.xz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 182832261,
       "digest": "sha256:011ae86f9e02af10c95f358a235e6dde111700ab768f68587b749d4c0228fd2b",
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2026-10-28T20:33:22Z",
       "updated_at": "2026-10-28T20:33:27Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_aarch64.apk"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 177829482,
       "digest": "sha256:9606564b819777af7517c1e9f9ddd0f02257e5ebc99b13c39a1ebe740c361285",
-      "download_count": 3126,
+      "download_count": 3171,
       "created_at": "2026-10-28T20:37:27Z",
       "updated_at": "2026-10-28T20:37:33Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_amd64.deb"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 106196048,
       "digest": "sha256:e9be66991de166f6f48b7a63ebb7d43092891c9a65f3a62e436957e7a85002b3",
-      "download_count": 662,
+      "download_count": 677,
       "created_at": "2026-10-28T20:33:35Z",
       "updated_at": "2026-10-28T20:33:39Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_arm64-portable.tar.xz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 176062076,
       "digest": "sha256:33d25279d505c28322ca300d8b1bda4689b757c29396d7b62a0bddac5ed2c971",
-      "download_count": 680,
+      "download_count": 784,
       "created_at": "2026-10-28T20:27:01Z",
       "updated_at": "2026-10-28T20:27:06Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_arm64.deb"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 108922632,
       "digest": "sha256:1bf13c247527eddc4858839bf8d5c7c3c281027fdf6588157d8b82c718da7eed",
-      "download_count": 102,
+      "download_count": 105,
       "created_at": "2026-10-28T20:56:55Z",
       "updated_at": "2026-10-28T20:57:04Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_macos_amd64-portable.tar.xz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 102252632,
       "digest": "sha256:c93acd2bd351cfa839c2fb18f9ee78c7410ad5e1020b85f486262bfeb312e726",
-      "download_count": 521,
+      "download_count": 530,
       "created_at": "2026-10-28T20:42:56Z",
       "updated_at": "2026-10-28T20:43:01Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_macos_arm64-portable.tar.xz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 114408916,
       "digest": "sha256:f0e9e6d352d29b8659df5be9b411c28cac85d167d500edb1c735fe63133b47c1",
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2026-10-28T20:29:29Z",
       "updated_at": "2026-10-28T20:29:34Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_s390x-portable.tar.xz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 110905720,
       "digest": "sha256:17049a23ba8cbcf4780c4bc9b4aeb519f2801ceabe7304b55d3d622acca03b8c",
-      "download_count": 7695,
+      "download_count": 7815,
       "created_at": "2026-10-28T20:37:59Z",
       "updated_at": "2026-10-28T20:38:03Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64-portable.tar.xz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 185625477,
       "digest": "sha256:d82c608e0934ba0797d1a37cbcf5a3848437980cd1665d4f645834cc2c3dc07a",
-      "download_count": 74,
+      "download_count": 75,
       "created_at": "2026-10-28T20:30:26Z",
       "updated_at": "2026-10-28T20:30:36Z",
       "browser_download_url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64.apk"
