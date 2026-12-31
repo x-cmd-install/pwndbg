@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,336 · **Forks**: 1,365 · **Open issues**: 1,394 · **Contributors**: 338
+- **Stars**: 11,338 · **Forks**: 1,365 · **Open issues**: 1,394 · **Contributors**: 338
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 39 | 13 | 2 | 6 | 32 |
-| last60d | 2026-10-31 | 0 | 74 | 13 | 3 | 8 | 77 |
-| 90d | 2026-10-01 | 2 | 127 | 17 | 10 | 12 | 134 |
-| last180d | 2026-07-03 | 4 | 217 | 25 | 48 | 30 | 271 |
-| 360d | 2026-01-04 | 6 | 473 | 25 | 112 | 59 | 546 |
-| last720d | 2025-01-09 | 13 | 1032 | 27 | 301 | 122 | 1129 |
+| 30d | 2026-12-01 | 0 | 33 | 12 | 2 | 6 | 32 |
+| last60d | 2026-11-01 | 0 | 72 | 13 | 3 | 8 | 77 |
+| 90d | 2026-10-02 | 2 | 127 | 17 | 10 | 12 | 134 |
+| last180d | 2026-07-04 | 4 | 215 | 24 | 48 | 30 | 271 |
+| 360d | 2026-01-05 | 6 | 469 | 25 | 112 | 59 | 546 |
+| last720d | 2025-01-10 | 13 | 1031 | 27 | 301 | 122 | 1128 |
 
 ## Release assets
 
@@ -106,6 +106,15 @@ Lowest-scoring checks:
 | [pwndbg_2026.10.28_x86_64-portable.tar.xz](https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64-portable.tar.xz) | 105.8 MiB | `other` |
 | [pwndbg_2026.10.28_x86_64.apk](https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64.apk) | 177.0 MiB | `other` |
 
+## Distribution status
+
+Reported by **38** distros on [repology.org](https://repology.org/project/pwndbg). **2** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2026.10.28` | ⚠️ outdated |
+| Alpine edge | `2026.10.28` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pwndbg` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -115,4 +124,4 @@ Install metadata for pwndbg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:07:01Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:14:58Z._
